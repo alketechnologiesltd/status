@@ -1,9 +1,14 @@
 {
   "state": "ok",
-  "note": "Planned work on Tuesday 29 December, 11:00 to about 11:40 UTC: you can keep reading, but for about 20 minutes nothing you do will be saved",
+  "note": "The planned work of 29 December is finished, and everything you do is saved as usual",
   "since": "2026-11-28T23:16:54+00:00",
-  "updated": "2026-12-28T18:55:32+00:00",
+  "updated": "2026-12-29T11:26:56+00:00",
   "history": [
+    {
+      "at": "2026-12-29T11:26:56+00:00",
+      "state": "ok",
+      "note": "The planned work of 29 December is finished, and everything you do is saved as usual"
+    },
     {
       "at": "2026-12-28T18:55:32+00:00",
       "state": "ok",
